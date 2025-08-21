@@ -45,6 +45,7 @@
     <header class="bg-white shadow-sm sticky top-0 z-50">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#" class="text-2xl font-bold text-indigo-600">Bharat Yatra</a>
+            <div id="google_translate_element" class="mx-4"></div>
             <div class="hidden md:flex space-x-6 items-center">
                 <a href="#destinations" class="text-gray-600 hover:text-indigo-600 transition">Destinations</a>
                 <a href="#about" class="text-gray-600 hover:text-indigo-600 transition">About</a>
@@ -84,623 +85,8 @@
                     <p class="text-gray-600 mt-2 text-lg">Curated list of must-visit places in India.</p>
                 </div>
 
-                <div class="space-y-8">
-                    <!-- Agra -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/E2E8F0/4A5568?text=Taj+Mahal" alt="Taj Mahal in Agra" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Agra, Uttar Pradesh</h3>
-                                <p class="text-gray-700 mb-4">Home to the iconic Taj Mahal, a testament to eternal love and a wonder of the world.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Jaipur -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/FBBF24/854D0E?text=Hawa+Mahal" alt="Hawa Mahal in Jaipur" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Jaipur, Rajasthan</h3>
-                                <p class="text-gray-700 mb-4">The 'Pink City', known for its majestic forts, vibrant markets, and rich royal history.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Kerala Backwaters -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/34D399/065F46?text=Kerala+Backwaters" alt="Kerala Backwaters" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Kerala Backwaters</h3>
-                                <p class="text-gray-700 mb-4">Experience tranquility on serene houseboats amidst lush greenery in 'God's Own Country'.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Leh-Ladakh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/60A5FA/1E3A8A?text=Leh-Ladakh" alt="Pangong Lake in Ladakh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Leh-Ladakh</h3>
-                                <p class="text-gray-700 mb-4">A land of high passes, breathtaking landscapes, and ancient monasteries.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Ladakh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/3B82F6/BFDBFE?text=Ladakh" alt="Scenic view of Ladakh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Ladakh</h3>
-                                <p class="text-gray-700 mb-4">Explore the stark beauty and unique culture of this high-altitude desert region.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Ladakh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Varanasi -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F59E0B/9A3412?text=Varanasi+Ghats" alt="Ghats of Varanasi" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Varanasi, Uttar Pradesh</h3>
-                                <p class="text-gray-700 mb-4">The spiritual heart of India, with ancient ghats along the sacred river Ganges.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Goa -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/0EA5E9/0C4A6E?text=Goa+Beach" alt="Beach in Goa" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Goa</h3>
-                                <p class="text-gray-700 mb-4">Famous for its sun-drenched beaches, vibrant nightlife, and Portuguese heritage.</p>
-                                <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Gaya Ji -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/9333EA/F3E8FF?text=Gaya+Ji+Pilgrimage" alt="A temple in Gaya Ji" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Gaya Ji, Bihar</h3>
-                                <p class="text-gray-700 mb-4">A major pilgrimage site for performing sacred rituals and ancestral rites.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/GayaJi/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Gaya -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/7C3AED/F5F3FF?text=Gaya+City" alt="The city of Gaya" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Gaya, Bihar</h3>
-                                <p class="text-gray-700 mb-4">A historic city known for its deep Buddhist connections and ancient temples.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Gaya/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Bodh Gaya -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/D97706/FEF3C7?text=Bodh+Gaya" alt="The Mahabodhi Temple in Bodh Gaya" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Bodh Gaya, Bihar</h3>
-                                <p class="text-gray-700 mb-4">Where Buddha attained Enlightenment under the Bodhi Tree; a top Buddhist site.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Bodhgaya-/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Discover Bihar -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/22C55E/F0FDF4?text=Discover+Bihar" alt="Map of Bihar" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Discover Bihar</h3>
-                                <p class="text-gray-700 mb-4">Explore the rich history, spiritual heritage, and culture of the entire state of Bihar.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/DiscoverBihar/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Bihar Explorer -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/16A34A/DCFCE7?text=Bihar+Explorer" alt="Exploring Bihar" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Bihar Explorer</h3>
-                                <p class="text-gray-700 mb-4">Your guide to the historical and cultural wonders of Bihar.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/BiharExplorer/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Bihar -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/166534/DCFCE7?text=Bihar" alt="Bihar Landscape" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Bihar</h3>
-                                <p class="text-gray-700 mb-4">Discover the ancient history and cultural depth of the land of enlightenment.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Bihar/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Gujarat -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F97316/FFEDD5?text=Gujarat+Culture" alt="Cultural view of Gujarat" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Gujarat</h3>
-                                <p class="text-gray-700 mb-4">A state of vibrant culture, rich history, and the majestic Asiatic lions.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Gujarat/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Gujarat -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/EA580C/FFF7ED?text=Explore+Gujarat" alt="Exploring the state of Gujarat" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Gujarat</h3>
-                                <p class="text-gray-700 mb-4">A detailed guide to the vibrant culture, heritage sites, and attractions of Gujarat.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Explore-Gujarat/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Unforgettable Journeys 2025 -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/10B981/D1FAE5?text=India+Journeys+2025" alt="A scenic route in India" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Unforgettable Journeys 2025</h3>
-                                <p class="text-gray-700 mb-4">A guide to the most epic travel experiences across India for the year 2025.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/India-s-Unforgettable-Journeys-2025/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Uttar Pradesh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/8B5CF6/EDE9FE?text=Uttar+Pradesh" alt="A view of Uttar Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Uttar Pradesh</h3>
-                                <p class="text-gray-700 mb-4">Discover the spiritual heartland of India, home to ancient cities and sacred rivers.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/UttarPradesh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Uttar Pradesh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/7E22CE/F5F3FF?text=Explore+UP" alt="Exploring Uttar Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Uttar Pradesh</h3>
-                                <p class="text-gray-700 mb-4">An in-depth look at the heritage, culture, and attractions of Uttar Pradesh.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Uttar-Pradesh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Uttar Pradesh Unveiled -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/6D28D9/F3E8FF?text=UP+Unveiled" alt="Unveiling Uttar Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Uttar Pradesh Unveiled</h3>
-                                <p class="text-gray-700 mb-4">A deeper dive into the hidden gems and cultural treasures of Uttar Pradesh.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/UttarPradeshUnveiled/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Uttarakhand -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/059669/D1FAE5?text=Uttarakhand" alt="Himalayan view in Uttarakhand" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Uttarakhand</h3>
-                                <p class="text-gray-700 mb-4">Known as the 'Land of the Gods,' famous for its Himalayan peaks and sacred rivers.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Uttarakhand/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Himachal Pradesh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/047857/A7F3D0?text=Himachal+Pradesh" alt="Mountains in Himachal Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Himachal Pradesh</h3>
-                                <p class="text-gray-700 mb-4">Home to scenic mountain towns, trekking trails, and stunning natural beauty.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/HimachalPradesh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Discover Himachal -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/065F46/6EE7B7?text=Discover+Himachal" alt="Discovering Himachal Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Discover Himachal</h3>
-                                <p class="text-gray-700 mb-4">An immersive guide to exploring the serene landscapes and culture of Himachal.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/DiscoverHimachal/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Jammu & Kashmir -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/3B82F6/DBEAFE?text=Jammu+%26+Kashmir" alt="A valley in Jammu & Kashmir" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Jammu & Kashmir</h3>
-                                <p class="text-gray-700 mb-4">Often called 'Paradise on Earth,' known for its stunning valleys, lakes, and mountains.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/JammuKashmir/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Explore Jammu & Kashmir -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/2563EB/BFDBFE?text=Explore+J%26K" alt="Exploring Jammu & Kashmir" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Jammu & Kashmir</h3>
-                                <p class="text-gray-700 mb-4">A comprehensive guide to the breathtaking beauty and culture of J&K.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/JammuKashmir1/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Punjab -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F59E0B/FDE68A?text=Punjab" alt="The Golden Temple in Punjab" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Punjab</h3>
-                                <p class="text-gray-700 mb-4">The land of five rivers, known for its vibrant culture and the iconic Golden Temple.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Punjab/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Punjab -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/CA8A04/FEF9C3?text=Explore+Punjab" alt="Exploring Punjab" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Punjab</h3>
-                                <p class="text-gray-700 mb-4">A guide to the rich culture, history, and attractions of Punjab.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Punjabtourism/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Haryana -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/047857/A7F3D0?text=Haryana" alt="A view of Haryana's fields" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Haryana</h3>
-                                <p class="text-gray-700 mb-4">A land of ancient history and vibrant culture, from Kurukshetra to modern cities.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Haryana/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Explore Haryana -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/059669/A7F3D0?text=Explore+Haryana" alt="Exploring Haryana" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Haryana</h3>
-                                <p class="text-gray-700 mb-4">A detailed guide to the culture, heritage, and attractions of Haryana.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/haryanatourism/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Rajasthan -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F43F5E/FFE4E6?text=Rajasthan" alt="A fort in Rajasthan" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Rajasthan</h3>
-                                <p class="text-gray-700 mb-4">The Land of Kings, famous for its majestic forts, vibrant culture, and vast deserts.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Rajasthan/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Rajasthan -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/E11D48/FFF1F2?text=Explore+Rajasthan" alt="Exploring Rajasthan" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Rajasthan</h3>
-                                <p class="text-gray-700 mb-4">A detailed guide to the royal heritage, colorful cities, and desert landscapes of Rajasthan.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/ExploreRajasthan/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Madhya Pradesh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/16A34A/D1FAE5?text=Madhya+Pradesh" alt="A temple in Madhya Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Madhya Pradesh</h3>
-                                <p class="text-gray-700 mb-4">The "Heart of India," known for its national parks, ancient temples, and rich history.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/MadhyaPradesh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Explore Madhya Pradesh -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/15803D/BBF7D0?text=Explore+MP" alt="Exploring Madhya Pradesh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Madhya Pradesh</h3>
-                                <p class="text-gray-700 mb-4">A guide to the wildlife, heritage, and natural wonders of Madhya Pradesh.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/MadhyaPradeshplace/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Maharashtra -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                         <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/DC2626/FEE2E2?text=Maharashtra" alt="A view of Maharashtra" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Maharashtra</h3>
-                                <p class="text-gray-700 mb-4">Home to bustling cities, ancient caves, and a stunning coastline.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Maharashtra/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Maharashtra -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/B91C1C/FEE2E2?text=Explore+Maharashtra" alt="Exploring Maharashtra" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Maharashtra</h3>
-                                <p class="text-gray-700 mb-4">Discover the diverse landscapes and rich culture of Maharashtra.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/MaharashtraPlace/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Karnataka -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/BE185D/FCE7F3?text=Karnataka" alt="A view of Karnataka" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Karnataka</h3>
-                                <p class="text-gray-700 mb-4">A land of ancient ruins, tech hubs, and stunning natural beauty.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Karnataka/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Karnataka -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/9D174D/FBCFE8?text=Explore+Karnataka" alt="Exploring Karnataka" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Karnataka</h3>
-                                <p class="text-gray-700 mb-4">A detailed travel guide to the wonders and heritage of Karnataka.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/KarnatakaTour/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Kerala -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/059669/D1FAE5?text=Kerala" alt="A view of Kerala" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Kerala</h3>
-                                <p class="text-gray-700 mb-4">Discover the serene backwaters, lush tea plantations, and vibrant culture of Kerala.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Kerala/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Kerala -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/047857/A7F3D0?text=Explore+Kerala" alt="Exploring Kerala" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Kerala</h3>
-                                <p class="text-gray-700 mb-4">An in-depth guide to the beautiful landscapes and rich traditions of Kerala.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/ExploreKerala/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Tamil Nadu -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F97316/FFEDD5?text=Tamil+Nadu" alt="A temple in Tamil Nadu" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Tamil Nadu</h3>
-                                <p class="text-gray-700 mb-4">The land of ancient temples, vibrant traditions, and beautiful coastlines.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/TamilNadu/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Explore Tamil Nadu -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/DB2777/FDF2F8?text=Explore+Tamil+Nadu" alt="Exploring Tamil Nadu" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Tamil Nadu</h3>
-                                <p class="text-gray-700 mb-4">A journey through the rich heritage and vibrant culture of Tamil Nadu.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/TamilNaduPlace/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Telangana -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F472B6/FCE7F3?text=Telangana" alt="A view of Telangana" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Telangana</h3>
-                                <p class="text-gray-700 mb-4">A state known for its rich history, iconic monuments, and delectable cuisine.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Telangana/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Telangana -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/EC4899/FDF2F8?text=Explore+Telangana" alt="Exploring Telangana" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Telangana</h3>
-                                <p class="text-gray-700 mb-4">A deep dive into the vibrant culture, heritage, and attractions of Telangana.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/ExploreTelangana/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Odisha -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F9A8D4/FDF2F8?text=Odisha" alt="A temple in Odisha" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Odisha</h3>
-                                <p class="text-gray-700 mb-4">Discover ancient temples, serene beaches, and rich cultural heritage.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Odisha/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Odisha -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/F472B6/FCE7F3?text=Explore+Odisha" alt="Exploring Odisha" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Odisha</h3>
-                                <p class="text-gray-700 mb-4">A guide to the magnificent temples, art, and natural beauty of Odisha.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/ExploreOdisha/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- West Bengal -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/E11D48/FFF1F2?text=West+Bengal" alt="A view of West Bengal" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">West Bengal</h3>
-                                <p class="text-gray-700 mb-4">A land of rich culture, from the Himalayas to the Bay of Bengal.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/WestBengal/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Discover West Bengal -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/BE123C/FFF1F2?text=Discover+West+Bengal" alt="Discovering West Bengal" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Discover West Bengal</h3>
-                                <p class="text-gray-700 mb-4">An exploration of the artistic heritage and vibrant festivals of West Bengal.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/DiscoverWestBengal/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Jharkhand -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/9F1239/FFF1F2?text=Jharkhand" alt="A waterfall in Jharkhand" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Jharkhand</h3>
-                                <p class="text-gray-700 mb-4">The 'Land of Forests,' known for its rich mineral resources and tribal culture.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Jharkhand/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Chhattisgarh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/86198F/FAE8FF?text=Chhattisgarh" alt="A view of Chhattisgarh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Chhattisgarh</h3>
-                                <p class="text-gray-700 mb-4">Home to ancient caves, stunning waterfalls, and a rich tribal heritage.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Chhattisgarh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Chhattisgarh -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/701A75/FAE8FF?text=Explore+Chhattisgarh" alt="Exploring Chhattisgarh" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Chhattisgarh</h3>
-                                <p class="text-gray-700 mb-4">A journey into the tribal heartland, rich in culture and natural beauty.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/ExploreChhattisgarh/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Assam -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/06B6D4/CFFAFE?text=Assam" alt="Tea gardens in Assam" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Assam</h3>
-                                <p class="text-gray-700 mb-4">Home to the one-horned rhinoceros, lush tea gardens, and the mighty Brahmaputra river.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Assam/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Assam -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/0891B2/A5F3FC?text=Explore+Assam" alt="Exploring Assam" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Assam</h3>
-                                <p class="text-gray-700 mb-4">A detailed guide to the tea gardens, wildlife, and culture of Assam.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/AssamPlace/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                     <!-- Manipur -->
-                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/0E7490/A5F3FC?text=Manipur" alt="A view of Manipur" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Manipur</h3>
-                                <p class="text-gray-700 mb-4">The 'Jewel of India,' known for its classical dance, serene landscapes, and floating islands.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Manipur/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Discover Manipur -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/155E75/A5F3FC?text=Discover+Manipur" alt="Discovering Manipur" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Discover Manipur</h3>
-                                <p class="text-gray-700 mb-4">An in-depth guide to the culture, traditions, and natural beauty of Manipur.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/DiscoverManipur/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Mizoram -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/0E7490/A5F3FC?text=Mizoram" alt="A view of Mizoram" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Mizoram</h3>
-                                <p class="text-gray-700 mb-4">A land of rolling hills, vibrant festivals, and serene landscapes.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Mizoram/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Explore Mizoram -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/164E63/A5F3FC?text=Explore+Mizoram" alt="Exploring Mizoram" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Explore Mizoram</h3>
-                                <p class="text-gray-700 mb-4">A guide to the vibrant culture, lush landscapes, and unique traditions of Mizoram.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/MizoramPlace/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Nagaland (NEW) -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        <div class="destination-card bg-white rounded-xl overflow-hidden shadow-lg">
-                            <img src="https://placehold.co/600x400/164E63/A5F3FC?text=Nagaland" alt="A view of Nagaland" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
-                            <div class="p-6">
-                                <h3 class="text-2xl font-bold mb-2 text-gray-900">Nagaland</h3>
-                                <p class="text-gray-700 mb-4">The 'Land of Festivals,' known for its vibrant tribal culture and stunning landscapes.</p>
-                                <a href="https://vishalhospitalrajkot.github.io/Nagaland/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <!-- Destination cards will be dynamically inserted here -->
                 </div>
 
             </div>
@@ -710,10 +96,36 @@
     <!-- Footer Section -->
     <footer id="contact" class="bg-gray-800 text-white">
         <div class="container mx-auto px-6 py-10">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-                <div>
-                    <h4 class="text-lg font-bold mb-4">Bharat Yatra</h4>
-                    <p class="text-gray-400">Your ultimate guide to exploring the incredible diversity and beauty of India.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-bold mb-2">Vishal hospital (Rajkot)</h4>
+                            <p class="text-gray-400">Kailashwadi Main Road, opposite Taluka Polish Choki, Junction Plot, Rajkot, Gujarat 360001</p>
+                            <p class="text-gray-400 mt-2">Mobile: 9228105245</p>
+                            <p class="text-gray-400">Landline: 0281-2450408</p>
+                            <a href="https://vishalhospitalrajkot.github.io/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Website</a>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-2">Vishal Banquet Hall</h4>
+                            <p class="text-gray-400">Gaya-Dobhi Rd, Musatpura, Bihar 823004</p>
+                             <a href="https://www.google.com/maps/search/?api=1&query=24.7191970,84.9683858" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">View on Map</a>
+                            <p class="text-gray-400 mt-2">Mobile: 9228105245</p>
+                            <a href="https://vishalbanquethall1.github.io/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Website</a>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-2">Vishal hospital (Bodhgaya)</h4>
+                            <p class="text-gray-400">Gaya-Dobhi Rd, Musatpura, Bihar 823004</p>
+                            <p class="text-gray-400 mt-2">Mobile: 9228105245</p>
+                            <a href="https://vishalhospitalrajkot.github.io/vishalhospitalbodhgaya/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Website</a>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-2">Dr. Anoop Lal Sinha</h4>
+                            <p class="text-gray-400 mt-2">Mobile: 9228105245</p>
+                            <a href="https://vishalhospitalrajkot.github.io/Dr.AnoopLalSinha/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
+                        </div>
+                    </div>
                 </div>
                 <div>
                     <h4 class="text-lg font-bold mb-4">Quick Links</h4>
@@ -722,10 +134,8 @@
                         <li class="mb-2"><a href="#destinations" class="text-gray-400 hover:text-white">Destinations</a></li>
                         <li class="mb-2"><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
                     </ul>
-                </div>
-                <div>
-                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
-                    <div class="flex justify-center md:justify-start space-x-4">
+                    <h4 class="text-lg font-bold mt-6 mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
                         <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
                         <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
                         <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
@@ -738,6 +148,13 @@
         </div>
     </footer>
 
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+          new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
     <script>
         // Feather Icons initialization
         feather.replace();
@@ -749,6 +166,688 @@
         mobileMenuButton.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
         });
+
+        // Function to create and append destination cards
+        function createDestinationCard(destination) {
+            const destinationsContainer = document.querySelector('#destinations .grid');
+            const card = document.createElement('div');
+            card.className = 'destination-card bg-white rounded-xl overflow-hidden shadow-lg';
+            
+            card.innerHTML = `
+                <img src="${destination.image}" alt="${destination.alt}" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/4A5568?text=Image+Not+Found';">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-gray-900">${destination.title}</h3>
+                    <p class="text-gray-700 mb-4">${destination.description}</p>
+                    <a href="${destination.link}" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Learn More &rarr;</a>
+                </div>
+            `;
+            destinationsContainer.appendChild(card);
+        }
+
+        // Array of all destinations
+        const destinations = [
+             {
+                title: 'Incredible India',
+                description: 'Discover the rich culture, history, and beauty of India.',
+                link: 'https://vishalhospitalrajkot.github.io/INDIA/',
+                image: 'https://placehold.co/600x400/FF9933/FFFFFF?text=Incredible+India',
+                alt: 'Incredible India'
+            },
+            {
+                title: 'Agra, Uttar Pradesh',
+                description: 'Home to the iconic Taj Mahal, a testament to eternal love and a wonder of the world.',
+                link: '#',
+                image: 'https://placehold.co/600x400/E2E8F0/4A5568?text=Taj+Mahal',
+                alt: 'Taj Mahal in Agra'
+            },
+            {
+                title: 'Jaipur, Rajasthan',
+                description: "The 'Pink City', known for its majestic forts, vibrant markets, and rich royal history.",
+                link: '#',
+                image: 'https://placehold.co/600x400/FBBF24/854D0E?text=Hawa+Mahal',
+                alt: 'Hawa Mahal in Jaipur'
+            },
+             {
+                title: 'Kerala Backwaters',
+                description: "Experience tranquility on serene houseboats amidst lush greenery in 'God's Own Country'.",
+                link: '#',
+                image: 'https://placehold.co/600x400/34D399/065F46?text=Kerala+Backwaters',
+                alt: 'Kerala Backwaters'
+            },
+            {
+                title: 'Leh-Ladakh',
+                description: 'A land of high passes, breathtaking landscapes, and ancient monasteries.',
+                link: '#',
+                image: 'https://placehold.co/600x400/60A5FA/1E3A8A?text=Leh-Ladakh',
+                alt: 'Pangong Lake in Ladakh'
+            },
+            {
+                title: 'Ladakh',
+                description: 'Explore the stark beauty and unique culture of this high-altitude desert region.',
+                link: 'https://vishalhospitalrajkot.github.io/Ladakh/',
+                image: 'https://placehold.co/600x400/3B82F6/BFDBFE?text=Ladakh',
+                alt: 'Scenic view of Ladakh'
+            },
+            {
+                title: 'Varanasi, Uttar Pradesh',
+                description: 'The spiritual heart of India, with ancient ghats along the sacred river Ganges.',
+                link: '#',
+                image: 'https://placehold.co/600x400/F59E0B/9A3412?text=Varanasi+Ghats',
+                alt: 'Ghats of Varanasi'
+            },
+            {
+                title: 'Goa',
+                description: 'Famous for its sun-drenched beaches, vibrant nightlife, and Portuguese heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/Goa/',
+                image: 'https://placehold.co/600x400/0EA5E9/0C4A6E?text=Goa+Beach',
+                alt: 'Beach in Goa'
+            },
+            {
+                title: 'Explore Goa',
+                description: 'A detailed guide to the beaches, nightlife, and Portuguese heritage of Goa.',
+                link: 'https://vishalhospitalrajkot.github.io/GoaExplore/',
+                image: 'https://placehold.co/600x400/0EA5E9/BFDBFE?text=Explore+Goa',
+                alt: 'Exploring Goa'
+            },
+             {
+                title: 'Gaya Ji, Bihar',
+                description: 'A major pilgrimage site for performing sacred rituals and ancestral rites.',
+                link: 'https://vishalhospitalrajkot.github.io/GayaJi/',
+                image: 'https://placehold.co/600x400/9333EA/F3E8FF?text=Gaya+Ji+Pilgrimage',
+                alt: 'A temple in Gaya Ji'
+            },
+            {
+                title: 'Gaya, Bihar',
+                description: 'A historic city known for its deep Buddhist connections and ancient temples.',
+                link: 'https://vishalhospitalrajkot.github.io/Gaya/',
+                image: 'https://placehold.co/600x400/7C3AED/F5F3FF?text=Gaya+City',
+                alt: 'The city of Gaya'
+            },
+            {
+                title: 'Bodh Gaya, Bihar',
+                description: 'Where Buddha attained Enlightenment under the Bodhi Tree; a top Buddhist site.',
+                link: 'https://vishalhospitalrajkot.github.io/Bodhgaya-/',
+                image: 'https://placehold.co/600x400/D97706/FEF3C7?text=Bodh+Gaya',
+                alt: 'The Mahabodhi Temple in Bodh Gaya'
+            },
+            {
+                title: 'Explore Bodhgaya',
+                description: 'An in-depth guide to the temples, monasteries, and spiritual sites of Bodhgaya.',
+                link: 'https://vishalhospitalrajkot.github.io/BodhgayaExplore/',
+                image: 'https://placehold.co/600x400/B45309/FEF3C7?text=Explore+Bodhgaya',
+                alt: 'Exploring the sacred sites of Bodhgaya'
+            },
+            {
+                title: 'Discover Bihar',
+                description: 'Explore the rich history, spiritual heritage, and culture of the entire state of Bihar.',
+                link: 'https://vishalhospitalrajkot.github.io/DiscoverBihar/',
+                image: 'https://placehold.co/600x400/22C55E/F0FDF4?text=Discover+Bihar',
+                alt: 'Map of Bihar'
+            },
+             {
+                title: 'Bihar Explorer',
+                description: 'Your guide to the historical and cultural wonders of Bihar.',
+                link: 'https://vishalhospitalrajkot.github.io/BiharExplorer/',
+                image: 'https://placehold.co/600x400/16A34A/DCFCE7?text=Bihar+Explorer',
+                alt: 'Exploring Bihar'
+            },
+            {
+                title: 'Bihar',
+                description: 'Discover the ancient history and cultural depth of the land of enlightenment.',
+                link: 'https://vishalhospitalrajkot.github.io/Bihar/',
+                image: 'https://placehold.co/600x400/166534/DCFCE7?text=Bihar',
+                alt: 'Bihar Landscape'
+            },
+            {
+                title: 'Gujarat',
+                description: 'A state of vibrant culture, rich history, and the majestic Asiatic lions.',
+                link: 'https://vishalhospitalrajkot.github.io/Gujarat/',
+                image: 'https://placehold.co/600x400/F97316/FFEDD5?text=Gujarat+Culture',
+                alt: 'Cultural view of Gujarat'
+            },
+            {
+                title: 'Explore Gujarat',
+                description: 'A detailed guide to the vibrant culture, heritage sites, and attractions of Gujarat.',
+                link: 'https://vishalhospitalrajkot.github.io/Explore-Gujarat/',
+                image: 'https://placehold.co/600x400/EA580C/FFF7ED?text=Explore+Gujarat',
+                alt: 'Exploring the state of Gujarat'
+            },
+            {
+                title: 'Unforgettable Journeys 2025',
+                description: 'A guide to the most epic travel experiences across India for the year 2025.',
+                link: 'https://vishalhospitalrajkot.github.io/India-s-Unforgettable-Journeys-2025/',
+                image: 'https://placehold.co/600x400/10B981/D1FAE5?text=India+Journeys+2025',
+                alt: 'A scenic route in India'
+            },
+            {
+                title: 'Uttar Pradesh',
+                description: 'Discover the spiritual heartland of India, home to ancient cities and sacred rivers.',
+                link: 'https://vishalhospitalrajkot.github.io/UttarPradesh/',
+                image: 'https://placehold.co/600x400/8B5CF6/EDE9FE?text=Uttar+Pradesh',
+                alt: 'A view of Uttar Pradesh'
+            },
+            {
+                title: 'Explore Uttar Pradesh',
+                description: 'An in-depth look at the heritage, culture, and attractions of Uttar Pradesh.',
+                link: 'https://vishalhospitalrajkot.github.io/Uttar-Pradesh/',
+                image: 'https://placehold.co/600x400/7E22CE/F5F3FF?text=Explore+UP',
+                alt: 'Exploring Uttar Pradesh'
+            },
+            {
+                title: 'Uttar Pradesh Unveiled',
+                description: 'A deeper dive into the hidden gems and cultural treasures of Uttar Pradesh.',
+                link: 'https://vishalhospitalrajkot.github.io/UttarPradeshUnveiled/',
+                image: 'https://placehold.co/600x400/6D28D9/F3E8FF?text=UP+Unveiled',
+                alt: 'Unveiling Uttar Pradesh'
+            },
+             {
+                title: 'Uttarakhand',
+                description: "Known as the 'Land of the Gods,' famous for its Himalayan peaks and sacred rivers.",
+                link: 'https://vishalhospitalrajkot.github.io/Uttarakhand/',
+                image: 'https://placehold.co/600x400/059669/D1FAE5?text=Uttarakhand',
+                alt: 'Himalayan view in Uttarakhand'
+            },
+            {
+                title: 'Himachal Pradesh',
+                description: 'Home to scenic mountain towns, trekking trails, and stunning natural beauty.',
+                link: 'https://vishalhospitalrajkot.github.io/HimachalPradesh/',
+                image: 'https://placehold.co/600x400/047857/A7F3D0?text=Himachal+Pradesh',
+                alt: 'Mountains in Himachal Pradesh'
+            },
+            {
+                title: 'Discover Himachal',
+                description: 'An immersive guide to exploring the serene landscapes and culture of Himachal.',
+                link: 'https://vishalhospitalrajkot.github.io/DiscoverHimachal/',
+                image: 'https://placehold.co/600x400/065F46/6EE7B7?text=Discover+Himachal',
+                alt: 'Discovering Himachal Pradesh'
+            },
+            {
+                title: 'Jammu & Kashmir',
+                description: "Often called 'Paradise on Earth,' known for its stunning valleys, lakes, and mountains.",
+                link: 'https://vishalhospitalrajkot.github.io/JammuKashmir/',
+                image: 'https://placehold.co/600x400/3B82F6/DBEAFE?text=Jammu+%26+Kashmir',
+                alt: 'A valley in Jammu & Kashmir'
+            },
+             {
+                title: 'Explore Jammu & Kashmir',
+                description: 'A comprehensive guide to the breathtaking beauty and culture of J&K.',
+                link: 'https://vishalhospitalrajkot.github.io/JammuKashmir1/',
+                image: 'https://placehold.co/600x400/2563EB/BFDBFE?text=Explore+J%26K',
+                alt: 'Exploring Jammu & Kashmir'
+            },
+            {
+                title: 'Punjab',
+                description: 'The land of five rivers, known for its vibrant culture and the iconic Golden Temple.',
+                link: 'https://vishalhospitalrajkot.github.io/Punjab/',
+                image: 'https://placehold.co/600x400/F59E0B/FDE68A?text=Punjab',
+                alt: 'The Golden Temple in Punjab'
+            },
+            {
+                title: 'Explore Punjab',
+                description: 'A guide to the rich culture, history, and attractions of Punjab.',
+                link: 'https://vishalhospitalrajkot.github.io/Punjabtourism/',
+                image: 'https://placehold.co/600x400/CA8A04/FEF9C3?text=Explore+Punjab',
+                alt: 'Exploring Punjab'
+            },
+            {
+                title: 'Haryana',
+                description: 'A land of ancient history and vibrant culture, from Kurukshetra to modern cities.',
+                link: 'https://vishalhospitalrajkot.github.io/Haryana/',
+                image: 'https://placehold.co/600x400/047857/A7F3D0?text=Haryana',
+                alt: "A view of Haryana's fields"
+            },
+             {
+                title: 'Explore Haryana',
+                description: 'A detailed guide to the culture, heritage, and attractions of Haryana.',
+                link: 'https://vishalhospitalrajkot.github.io/haryanatourism/',
+                image: 'https://placehold.co/600x400/059669/A7F3D0?text=Explore+Haryana',
+                alt: 'Exploring Haryana'
+            },
+            {
+                title: 'Rajasthan',
+                description: 'The Land of Kings, famous for its majestic forts, vibrant culture, and vast deserts.',
+                link: 'https://vishalhospitalrajkot.github.io/Rajasthan/',
+                image: 'https://placehold.co/600x400/F43F5E/FFE4E6?text=Rajasthan',
+                alt: 'A fort in Rajasthan'
+            },
+            {
+                title: 'Explore Rajasthan',
+                description: 'A detailed guide to the royal heritage, colorful cities, and desert landscapes of Rajasthan.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreRajasthan/',
+                image: 'https://placehold.co/600x400/E11D48/FFF1F2?text=Explore+Rajasthan',
+                alt: 'Exploring Rajasthan'
+            },
+            {
+                title: 'Madhya Pradesh',
+                description: 'The "Heart of India," known for its national parks, ancient temples, and rich history.',
+                link: 'https://vishalhospitalrajkot.github.io/MadhyaPradesh/',
+                image: 'https://placehold.co/600x400/16A34A/D1FAE5?text=Madhya+Pradesh',
+                alt: 'A temple in Madhya Pradesh'
+            },
+             {
+                title: 'Explore Madhya Pradesh',
+                description: 'A guide to the wildlife, heritage, and natural wonders of Madhya Pradesh.',
+                link: 'https://vishalhospitalrajkot.github.io/MadhyaPradeshplace/',
+                image: 'https://placehold.co/600x400/15803D/BBF7D0?text=Explore+MP',
+                alt: 'Exploring Madhya Pradesh'
+            },
+             {
+                title: 'Maharashtra',
+                description: 'Home to bustling cities, ancient caves, and a stunning coastline.',
+                link: 'https://vishalhospitalrajkot.github.io/Maharashtra/',
+                image: 'https://placehold.co/600x400/DC2626/FEE2E2?text=Maharashtra',
+                alt: 'A view of Maharashtra'
+            },
+            {
+                title: 'Explore Maharashtra',
+                description: 'Discover the diverse landscapes and rich culture of Maharashtra.',
+                link: 'https://vishalhospitalrajkot.github.io/MaharashtraPlace/',
+                image: 'https://placehold.co/600x400/B91C1C/FEE2E2?text=Explore+Maharashtra',
+                alt: 'Exploring Maharashtra'
+            },
+            {
+                title: 'Karnataka',
+                description: 'A land of ancient ruins, tech hubs, and stunning natural beauty.',
+                link: 'https://vishalhospitalrajkot.github.io/Karnataka/',
+                image: 'https://placehold.co/600x400/BE185D/FCE7F3?text=Karnataka',
+                alt: 'A view of Karnataka'
+            },
+            {
+                title: 'Explore Karnataka',
+                description: 'A detailed travel guide to the wonders and heritage of Karnataka.',
+                link: 'https://vishalhospitalrajkot.github.io/KarnatakaTour/',
+                image: 'https://placehold.co/600x400/9D174D/FBCFE8?text=Explore+Karnataka',
+                alt: 'Exploring Karnataka'
+            },
+            {
+                title: 'Kerala',
+                description: 'Discover the serene backwaters, lush tea plantations, and vibrant culture of Kerala.',
+                link: 'https://vishalhospitalrajkot.github.io/Kerala/',
+                image: 'https://placehold.co/600x400/059669/D1FAE5?text=Kerala',
+                alt: 'A view of Kerala'
+            },
+            {
+                title: 'Explore Kerala',
+                description: 'An in-depth guide to the beautiful landscapes and rich traditions of Kerala.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreKerala/',
+                image: 'https://placehold.co/600x400/047857/A7F3D0?text=Explore+Kerala',
+                alt: 'Exploring Kerala'
+            },
+             {
+                title: 'Tamil Nadu',
+                description: 'The land of ancient temples, vibrant traditions, and beautiful coastlines.',
+                link: 'https://vishalhospitalrajkot.github.io/TamilNadu/',
+                image: 'https://placehold.co/600x400/F97316/FFEDD5?text=Tamil+Nadu',
+                alt: 'A temple in Tamil Nadu'
+            },
+             {
+                title: 'Explore Tamil Nadu',
+                description: 'A journey through the rich heritage and vibrant culture of Tamil Nadu.',
+                link: 'https://vishalhospitalrajkot.github.io/TamilNaduPlace/',
+                image: 'https://placehold.co/600x400/DB2777/FDF2F8?text=Explore+Tamil+Nadu',
+                alt: 'Exploring Tamil Nadu'
+            },
+             {
+                title: 'Telangana',
+                description: 'A state known for its rich history, iconic monuments, and delectable cuisine.',
+                link: 'https://vishalhospitalrajkot.github.io/Telangana/',
+                image: 'https://placehold.co/600x400/F472B6/FCE7F3?text=Telangana',
+                alt: 'A view of Telangana'
+            },
+            {
+                title: 'Explore Telangana',
+                description: 'A deep dive into the vibrant culture, heritage, and attractions of Telangana.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreTelangana/',
+                image: 'https://placehold.co/600x400/EC4899/FDF2F8?text=Explore+Telangana',
+                alt: 'Exploring Telangana'
+            },
+             {
+                title: 'Odisha',
+                description: 'Discover ancient temples, serene beaches, and rich cultural heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/Odisha/',
+                image: 'https://placehold.co/600x400/F9A8D4/FDF2F8?text=Odisha',
+                alt: 'A temple in Odisha'
+            },
+            {
+                title: 'Explore Odisha',
+                description: 'A guide to the magnificent temples, art, and natural beauty of Odisha.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreOdisha/',
+                image: 'https://placehold.co/600x400/F472B6/FCE7F3?text=Explore+Odisha',
+                alt: 'Exploring Odisha'
+            },
+            {
+                title: 'West Bengal',
+                description: 'A land of rich culture, from the Himalayas to the Bay of Bengal.',
+                link: 'https://vishalhospitalrajkot.github.io/WestBengal/',
+                image: 'https://placehold.co/600x400/E11D48/FFF1F2?text=West+Bengal',
+                alt: 'A view of West Bengal'
+            },
+            {
+                title: 'Discover West Bengal',
+                description: 'An exploration of the artistic heritage and vibrant festivals of West Bengal.',
+                link: 'https://vishalhospitalrajkot.github.io/DiscoverWestBengal/',
+                image: 'https://placehold.co/600x400/BE123C/FFF1F2?text=Discover+West+Bengal',
+                alt: 'Discovering West Bengal'
+            },
+             {
+                title: 'Jharkhand',
+                description: "The 'Land of Forests,' known for its rich mineral resources and tribal culture.",
+                link: 'https://vishalhospitalrajkot.github.io/Jharkhand/',
+                image: 'https://placehold.co/600x400/9F1239/FFF1F2?text=Jharkhand',
+                alt: 'A waterfall in Jharkhand'
+            },
+            {
+                title: 'Chhattisgarh',
+                description: 'Home to ancient caves, stunning waterfalls, and a rich tribal heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/Chhattisgarh/',
+                image: 'https://placehold.co/600x400/86198F/FAE8FF?text=Chhattisgarh',
+                alt: 'A view of Chhattisgarh'
+            },
+            {
+                title: 'Explore Chhattisgarh',
+                description: 'A journey into the tribal heartland, rich in culture and natural beauty.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreChhattisgarh/',
+                image: 'https://placehold.co/600x400/701A75/FAE8FF?text=Explore+Chhattisgarh',
+                alt: 'Exploring Chhattisgarh'
+            },
+            {
+                title: 'Assam',
+                description: 'Home to the one-horned rhinoceros, lush tea gardens, and the mighty Brahmaputra river.',
+                link: 'https://vishalhospitalrajkot.github.io/Assam/',
+                image: 'https://placehold.co/600x400/06B6D4/CFFAFE?text=Assam',
+                alt: 'Tea gardens in Assam'
+            },
+            {
+                title: 'Explore Assam',
+                description: 'A detailed guide to the tea gardens, wildlife, and culture of Assam.',
+                link: 'https://vishalhospitalrajkot.github.io/AssamPlace/',
+                image: 'https://placehold.co/600x400/0891B2/A5F3FC?text=Explore+Assam',
+                alt: 'Exploring Assam'
+            },
+             {
+                title: 'Manipur',
+                description: "The 'Jewel of India,' known for its classical dance, serene landscapes, and floating islands.",
+                link: 'https://vishalhospitalrajkot.github.io/Manipur/',
+                image: 'https://placehold.co/600x400/0E7490/A5F3FC?text=Manipur',
+                alt: 'A view of Manipur'
+            },
+            {
+                title: 'Discover Manipur',
+                description: 'An in-depth guide to the culture, traditions, and natural beauty of Manipur.',
+                link: 'https://vishalhospitalrajkot.github.io/DiscoverManipur/',
+                image: 'https://placehold.co/600x400/155E75/A5F3FC?text=Discover+Manipur',
+                alt: 'Discovering Manipur'
+            },
+            {
+                title: 'Mizoram',
+                description: 'A land of rolling hills, vibrant festivals, and serene landscapes.',
+                link: 'https://vishalhospitalrajkot.github.io/Mizoram/',
+                image: 'https://placehold.co/600x400/0E7490/A5F3FC?text=Mizoram',
+                alt: 'A view of Mizoram'
+            },
+            {
+                title: 'Explore Mizoram',
+                description: 'A guide to the vibrant culture, lush landscapes, and unique traditions of Mizoram.',
+                link: 'https://vishalhospitalrajkot.github.io/MizoramPlace/',
+                image: 'https://placehold.co/600x400/164E63/A5F3FC?text=Explore+Mizoram',
+                alt: 'Exploring Mizoram'
+            },
+            {
+                title: 'Nagaland',
+                description: "The 'Land of Festivals,' known for its vibrant tribal culture and stunning landscapes.",
+                link: 'https://vishalhospitalrajkot.github.io/Nagaland/',
+                image: 'https://placehold.co/600x400/10B981/A7F3D0?text=Nagaland',
+                alt: 'A view of Nagaland'
+            },
+            {
+                title: 'Explore Nagaland',
+                description: 'A detailed guide to the unique culture, traditions, and breathtaking landscapes of Nagaland.',
+                link: 'https://vishalhospitalrajkot.github.io/NagalandPlace/',
+                image: 'https://placehold.co/600x400/0F766E/A7F3D0?text=Explore+Nagaland',
+                alt: 'Exploring Nagaland'
+            },
+            {
+                title: 'Arunachal Pradesh',
+                description: "The 'Land of the Dawn-Lit Mountains,' known for its pristine beauty and diverse tribal culture.",
+                link: 'https://vishalhospitalrajkot.github.io/ArunachalPradesh/',
+                image: 'https://placehold.co/600x400/065F46/6EE7B7?text=Arunachal+Pradesh',
+                alt: 'A view of Arunachal Pradesh'
+            },
+             {
+                title: 'Explore Arunachal Pradesh',
+                description: 'A guide to the monasteries, mountains, and vibrant culture of Arunachal Pradesh.',
+                link: 'https://vishalhospitalrajkot.github.io/ArunachalPradesh/',
+                image: 'https://placehold.co/600x400/047857/6EE7B7?text=Explore+Arunachal',
+                alt: 'Exploring Arunachal Pradesh'
+            },
+            {
+                title: 'Tripura',
+                description: 'A land of rich history, magnificent palaces, and vibrant culture.',
+                link: 'https://vishalhospitalrajkot.github.io/Tripura/',
+                image: 'https://placehold.co/600x400/EC4899/FDF2F8?text=Tripura',
+                alt: 'A view of Tripura'
+            },
+            {
+                title: 'Explore Tripura',
+                description: 'Discover the unique heritage, rock carvings, and natural beauty of Tripura.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreTripura/',
+                image: 'https://placehold.co/600x400/DB2777/FDF2F8?text=Explore+Tripura',
+                alt: 'Exploring Tripura'
+            },
+            {
+                title: 'Meghalaya',
+                description: "The 'Abode of Clouds,' famous for its living root bridges and stunning waterfalls.",
+                link: 'https://vishalhospitalrajkot.github.io/Meghalaya/',
+                image: 'https://placehold.co/600x400/2563EB/DBEAFE?text=Meghalaya',
+                alt: 'A view of Meghalaya'
+            },
+            {
+                title: 'Explore Meghalaya',
+                description: 'A guide to the mesmerizing landscapes, caves, and vibrant culture of Meghalaya.',
+                link: 'https://vishalhospitalrajkot.github.io/ExploreMeghalaya/',
+                image: 'https://placehold.co/600x400/1D4ED8/DBEAFE?text=Explore+Meghalaya',
+                alt: 'Exploring Meghalaya'
+            },
+            {
+                title: 'Sikkim',
+                description: 'Nestled in the Himalayas, known for its pristine landscapes and vibrant monasteries.',
+                link: 'https://vishalhospitalrajkot.github.io/Sikkim/',
+                image: 'https://placehold.co/600x400/F43F5E/FFE4E6?text=Sikkim',
+                alt: 'A view of Sikkim'
+            },
+            {
+                title: 'Explore Sikkim',
+                description: 'A guide to the breathtaking mountains, serene lakes, and unique culture of Sikkim.',
+                link: 'https://vishalhospitalrajkot.github.io/SikkimExplore/',
+                image: 'https://placehold.co/600x400/E11D48/FFF1F2?text=Explore+Sikkim',
+                alt: 'Exploring Sikkim'
+            },
+            {
+                title: 'Daman and Diu',
+                description: 'A coastal paradise known for its serene beaches and Portuguese heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/DiuandDaman/',
+                image: 'https://placehold.co/600x400/0891B2/A5F3FC?text=Daman+%26+Diu',
+                alt: 'A view of Daman and Diu'
+            },
+            {
+                title: 'Explore Daman and Diu',
+                description: 'Your guide to the beautiful beaches, forts, and churches of Daman and Diu.',
+                link: 'https://vishalhospitalrajkot.github.io/DamanandDiuExplore/',
+                image: 'https://placehold.co/600x400/164E63/A5F3FC?text=Explore+Daman+%26+Diu',
+                alt: 'Exploring Daman and Diu'
+            },
+            {
+                title: 'Diu',
+                description: 'An island of tranquility with stunning beaches and a rich Portuguese history.',
+                link: 'https://vishalhospitalrajkot.github.io/Diu/',
+                image: 'https://placehold.co/600x400/0E7490/A5F3FC?text=Diu',
+                alt: 'A view of Diu'
+            },
+            {
+                title: 'Explore Diu',
+                description: 'A detailed guide to the forts, beaches, and cultural heritage of Diu.',
+                link: 'https://vishalhospitalrajkot.github.io/DiuExplore/',
+                image: 'https://placehold.co/600x400/155E75/A5F3FC?text=Explore+Diu',
+                alt: 'Exploring Diu'
+            },
+            {
+                title: 'Daman',
+                description: 'A city of tranquil beaches, historic forts, and a vibrant local culture.',
+                link: 'https://vishalhospitalrajkot.github.io/Daman/',
+                image: 'https://placehold.co/600x400/0E7490/A5F3FC?text=Daman',
+                alt: 'A view of Daman'
+            },
+            {
+                title: 'Explore Daman',
+                description: 'A comprehensive guide to the beaches, forts, and attractions of Daman.',
+                link: 'https://vishalhospitalrajkot.github.io/DamanExplore/',
+                image: 'https://placehold.co/600x400/155E75/A5F3FC?text=Explore+Daman',
+                alt: 'Exploring Daman'
+            },
+            {
+                title: 'Dadra and Nagar Haveli',
+                description: 'A union territory known for its lush greenery, winding rivers, and rich tribal heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/DadraandNagarHaveli/',
+                image: 'https://placehold.co/600x400/16A34A/D1FAE5?text=Dadra+%26+Nagar+Haveli',
+                alt: 'A view of Dadra and Nagar Haveli'
+            },
+            {
+                title: 'Explore Dadra and Nagar Haveli',
+                description: 'A detailed guide to the natural beauty, wildlife sanctuaries, and cultural attractions of the region.',
+                link: 'https://vishalhospitalrajkot.github.io/DadraAndNagarHaveliExplore/',
+                image: 'https://placehold.co/600x400/15803D/BBF7D0?text=Explore+DN',
+                alt: 'Exploring Dadra and Nagar Haveli'
+            },
+             {
+                title: 'Dadra',
+                description: 'A serene town known for its lush gardens, scenic lakes, and tribal culture.',
+                link: 'https://vishalhospitalrajkot.github.io/Dadra/',
+                image: 'https://placehold.co/600x400/DC2626/FEE2E2?text=Dadra',
+                alt: 'A view of Dadra'
+            },
+            {
+                title: 'Explore Dadra',
+                description: 'Your guide to the beautiful gardens, lakes, and cultural heritage of Dadra.',
+                link: 'https://vishalhospitalrajkot.github.io/-DadraExplore/',
+                image: 'https://placehold.co/600x400/B91C1C/FEE2E2?text=Explore+Dadra',
+                alt: 'Exploring Dadra'
+            },
+             {
+                title: 'Nagar Haveli',
+                description: 'A land of scenic beauty, with lush forests, winding rivers, and a rich tribal heritage.',
+                link: 'https://vishalhospitalrajkot.github.io/NagarHaveli/',
+                image: 'https://placehold.co/600x400/BE185D/FCE7F3?text=Nagar+Haveli',
+                alt: 'A view of Nagar Haveli'
+            },
+            {
+                title: 'Explore Nagar Haveli',
+                description: 'A detailed guide to the wildlife sanctuaries, tribal culture, and natural beauty of Nagar Haveli.',
+                link: 'https://vishalhospitalrajkot.github.io/NagarHaveliExplore/',
+                image: 'https://placehold.co/600x400/9D174D/FBCFE8?text=Explore+Nagar+Haveli',
+                alt: 'Exploring Nagar Haveli'
+            },
+            {
+                title: 'Gandhinagar',
+                description: 'The green capital of Gujarat, known for its planned layout and serene atmosphere.',
+                link: 'https://vishalhospitalrajkot.github.io/Gandhinagar/',
+                image: 'https://placehold.co/600x400/22C55E/DCFCE7?text=Gandhinagar',
+                alt: 'A view of Gandhinagar'
+            },
+            {
+                title: 'Explore Gandhinagar',
+                description: 'A guide to the temples, parks, and architectural marvels of Gandhinagar.',
+                link: 'https://vishalhospitalrajkot.github.io/GandhinagarExplore/',
+                image: 'https://placehold.co/600x400/16A34A/DCFCE7?text=Explore+Gandhinagar',
+                alt: 'Exploring Gandhinagar'
+            },
+            {
+                title: 'Puducherry',
+                description: 'A charming coastal town with a unique blend of French colonial heritage and Indian culture.',
+                link: 'https://vishalhospitalrajkot.github.io/Puducherry/',
+                image: 'https://placehold.co/600x400/F472B6/FCE7F3?text=Puducherry',
+                alt: 'A view of Puducherry'
+            },
+            {
+                title: 'Explore Puducherry',
+                description: 'A guide to the French Quarter, serene beaches, and spiritual havens of Puducherry.',
+                link: 'https://vishalhospitalrajkot.github.io/PuducherryExplore/',
+                image: 'https://placehold.co/600x400/EC4899/FDF2F8?text=Explore+Puducherry',
+                alt: 'Exploring Puducherry'
+            },
+            {
+                title: 'Lakshadweep',
+                description: 'A tropical archipelago of 36 islands with pristine coral reefs and turquoise lagoons.',
+                link: 'https://vishalhospitalrajkot.github.io/Lakshadweep/',
+                image: 'https://placehold.co/600x400/2DD4BF/0F766E?text=Lakshadweep',
+                alt: 'A view of Lakshadweep'
+            },
+            {
+                title: 'Explore Lakshadweep',
+                description: 'Your guide to the stunning coral islands, pristine beaches, and vibrant marine life of Lakshadweep.',
+                link: 'https://vishalhospitalrajkot.github.io/LakshadweepExplorer/',
+                image: 'https://placehold.co/600x400/14B8A6/0F766E?text=Explore+Lakshadweep',
+                alt: 'Exploring Lakshadweep'
+            },
+            {
+                title: 'Mumbai',
+                description: 'The bustling financial capital of India, known for its vibrant street life, colonial architecture, and Bollywood.',
+                link: 'https://vishalhospitalrajkot.github.io/Mumbai/',
+                image: 'https://placehold.co/600x400/F9A8D4/FDF2F8?text=Mumbai',
+                alt: 'A view of Mumbai'
+            },
+            {
+                title: 'Explore Mumbai',
+                description: 'A guide to the iconic landmarks, bustling markets, and vibrant culture of Mumbai.',
+                link: 'https://vishalhospitalrajkot.github.io/MumbaiExplore/',
+                image: 'https://placehold.co/600x400/F472B6/FCE7F3?text=Explore+Mumbai',
+                alt: 'Exploring Mumbai'
+            },
+            {
+                title: 'Andaman & Nicobar Islands',
+                description: 'A stunning archipelago in the Bay of Bengal, known for its pristine beaches, coral reefs, and lush rainforests.',
+                link: 'https://vishalhospitalrajkot.github.io/AndamanandNicobarIslands/',
+                image: 'https://placehold.co/600x400/1D4ED8/DBEAFE?text=Andaman+%26+Nicobar',
+                alt: 'A view of the Andaman & Nicobar Islands'
+            },
+            {
+                title: 'Explore Andaman & Nicobar',
+                description: "A comprehensive guide to the islands' best beaches, dive sites, and historical landmarks.",
+                link: 'https://vishalhospitalrajkot.github.io/AndamanandNicobarIslandExplore/',
+                image: 'https://placehold.co/600x400/2563EB/DBEAFE?text=Explore+Andaman',
+                alt: 'Exploring the Andaman & Nicobar Islands'
+            },
+             {
+                title: 'Nicobar Islands',
+                description: 'A remote and pristine archipelago, home to diverse tribal cultures and untouched natural beauty.',
+                link: 'https://vishalhospitalrajkot.github.io/Nicobar/',
+                image: 'https://placehold.co/600x400/1E3A8A/BFDBFE?text=Nicobar+Islands',
+                alt: 'A view of the Nicobar Islands'
+            },
+            {
+                title: 'Explore Nicobar Islands',
+                description: 'A guide to the unique culture, pristine beaches, and lush landscapes of the Nicobar Islands.',
+                link: 'https://vishalhospitalrajkot.github.io/Nicobar/',
+                image: 'https://placehold.co/600x400/1E40AF/BFDBFE?text=Explore+Nicobar',
+                alt: 'Exploring the Nicobar Islands'
+            },
+             {
+                title: 'Andaman Islands',
+                description: 'A tropical paradise with stunning beaches, crystal-clear waters, and vibrant coral reefs.',
+                link: 'https://vishalhospitalrajkot.github.io/Andaman/',
+                image: 'https://placehold.co/600x400/1D4ED8/DBEAFE?text=Andaman+Islands',
+                alt: 'A view of the Andaman Islands'
+            },
+            {
+                title: 'Explore Andaman',
+                description: 'A detailed guide to the best beaches, water sports, and attractions in the Andaman Islands.',
+                link: 'https://vishalhospitalrajkot.github.io/Andaman/',
+                image: 'https://placehold.co/600x400/2563EB/DBEAFE?text=Explore+Andaman',
+                alt: 'Exploring the Andaman Islands'
+            }
+        ];
+
+        // Populate the destinations on page load
+        destinations.forEach(createDestinationCard);
     </script>
 </body>
 </html>
